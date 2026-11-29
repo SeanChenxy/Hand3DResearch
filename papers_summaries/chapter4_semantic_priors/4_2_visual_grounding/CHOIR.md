@@ -2,7 +2,7 @@
 
 **Authors:** Hao Xu, Yilin Liu, Yinqiao Wang, Chi-Wing Fu, Niloy J. Mitra  
 **Date:** 2026-05-20  
-**Identifier:** [arXiv:2605.20992](https://arxiv.org/abs/2605.20992)  
+**Identifier:** [arXiv:2605.20992](https://arxiv.org/abs/2605.20992); journal version published in ACM TOG 2026 as "Open-CHOIR: Open-World Contact-Aware 4D Hand-Object Interaction Reconstruction" ([DOI:10.1145/3842509](https://doi.org/10.1145/3842509))  
 **Zotero item:** `XYG5ZQDU` ([Zotero](zotero://select/library/items/XYG5ZQDU))  
 **Evidence status:** Zotero metadata, abstract, and PDF extraction were verified.  
 

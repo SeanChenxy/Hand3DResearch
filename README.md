@@ -260,6 +260,14 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 
 > Foundation models (InstantMesh, Hunyuan3D, SAM 3D, MV-SAM3D) provide open-world shape completion and generation knowledge for occluded or unseen objects. These priors initialize complete object geometry before HOI-specific optimization with hand pose, silhouette, temporal, and contact constraints.
 
+- **[arXiv'26.11]HORCRUX** — *Generalizable Feed-Forward 3D Hand-Object Reconstruction with Coarse-to-Fine Contact Estimation*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.31812-b31b1b.svg)](https://arxiv.org/abs/2611.31812) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://shpark97.github.io/Horcrux) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/HORCRUX_arXiv2026.md)
+- **[arXiv'26.11]Grasping the Future** — *Grasping the Future: Joint 3D Hand-Object Forecasting from Internet Videos*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.12879-b31b1b.svg)](https://arxiv.org/abs/2611.12879) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://grasping-the-future.github.io) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/Grasping_the_Future_arXiv2026.md)
+- **[arXiv'26.10]4D-HOF** — *4D-HOF: Hand-Object Flow Matching for Feed-Forward 4D Interaction Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.08782-b31b1b.svg)](https://arxiv.org/abs/2610.08782) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://tamu-visual-ai.github.io/4D-HOF) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_2_shape_completion/4D_HOF_arXiv2026.md)
+- **[TOG'26]Open-CHOIR** — *Open-CHOIR: Open-World Contact-Aware 4D Hand-Object Interaction Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.20992-b31b1b.svg)](https://arxiv.org/abs/2605.20992) [![Paper](https://img.shields.io/badge/Paper-ACM-4B5D67.svg)](https://doi.org/10.1145/3842509) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://hxwork.github.io/collections/2026_CHOIR/index.html) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/hxwork/CHOIR) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_2_visual_grounding/CHOIR.md)
 - **[arXiv'26.02]AGILE** — *AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation*
   [![arXiv](https://img.shields.io/badge/arXiv-2602.04672-b31b1b.svg)](http://arxiv.org/abs/2602.04672) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_2_shape_completion/AGILE_arXiv2026.md)
 - **[arXiv'26.04]Grasp in Gaussians** — *Grasp in Gaussians: Fast Monocular Reconstruction of Dynamic Hand-Object Interactions*
@@ -293,6 +301,28 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 
 > Pre-trained visual geometry models (DUSt3R, VGGT, CUT3R, Metric3D, MoGe-2, Depth Anything 3, Video Depth Anything, UniDepth V2) inject depth, camera, point maps, cross-view correspondence, and world-space alignment into HOI pipelines.
 
+- **[arXiv'26.11]MetricHand** — *MetricHand: Geometry-Aware Flow Matching for 4D Hand Reconstruction in Metric World Space*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.21060-b31b1b.svg)](https://arxiv.org/abs/2611.21060) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://bieber1205.github.io/MetricHand/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/MetricHand_arXiv2026.md)
+- **[arXiv'26.11]WinDEX** — *WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.21143-b31b1b.svg)](https://arxiv.org/abs/2611.21143) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://fruitrabbit.github.io/WinDEX/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/WinDEX_arXiv2026.md)
+- **[ACM MM'26]CHORES** — *CHORES: Clutter-Robust Hand-Object Reconstruction with Geometry-Conditioned Target Disambiguation*
+  [![Paper](https://img.shields.io/badge/Paper-ACM-4B5D67.svg)](https://doi.org/10.1145/3767308.3835108) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/AiPhDres/CHORES) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/CHORES_ACMMM2026.md)
+- **[arXiv'26.11]Grasping the Future** — *Grasping the Future: Joint 3D Hand-Object Forecasting from Internet Videos*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.12879-b31b1b.svg)](https://arxiv.org/abs/2611.12879) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://grasping-the-future.github.io) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/Grasping_the_Future_arXiv2026.md)
+- **[arXiv'26.11]EgoLabel** — *EgoLabel: Zero-Shot Egocentric Auto-Labeling with Cross-Modal Consistency*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.12149-b31b1b.svg)](https://arxiv.org/abs/2611.12149) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/EgoLabel_arXiv2026.md)
+- **[arXiv'26.10]4D-HOF** — *4D-HOF: Hand-Object Flow Matching for Feed-Forward 4D Interaction Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.08782-b31b1b.svg)](https://arxiv.org/abs/2610.08782) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://tamu-visual-ai.github.io/4D-HOF) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_2_shape_completion/4D_HOF_arXiv2026.md)
+- **[arXiv'26.10]EgoFound3R** — *EgoFound3R: End-to-End Egocentric Hand Reconstruction in World Space with Point-Wise Interaction Attributes*
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.01210-b31b1b.svg)](https://arxiv.org/abs/2610.01210) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://mint-sjtu.github.io/EgoFound3R.io/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/EgoFound3R_arXiv2026.md)
+- **[arXiv'26.09]InfiniHand** — *InfiniHand: Streaming World-Space Hand Motion Estimation from Egocentric Video*
+  [![arXiv](https://img.shields.io/badge/arXiv-2609.35743-b31b1b.svg)](https://arxiv.org/abs/2609.35743) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://infinihand.github.io/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/InfiniHand_arXiv2026.md)
+- **[arXiv'26.09]MEgoVista** — *MEgoVista: Multi-view Ego-aware Motion Estimation for Metric 4D Hands and Head in the Wild*
+  [![arXiv](https://img.shields.io/badge/arXiv-2609.16684-b31b1b.svg)](https://arxiv.org/abs/2609.16684) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/MEgoVista_arXiv2026.md)
+- **[TOG'26]Open-CHOIR** — *Open-CHOIR: Open-World Contact-Aware 4D Hand-Object Interaction Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.20992-b31b1b.svg)](https://arxiv.org/abs/2605.20992) [![Paper](https://img.shields.io/badge/Paper-ACM-4B5D67.svg)](https://doi.org/10.1145/3842509) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://hxwork.github.io/collections/2026_CHOIR/index.html) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/hxwork/CHOIR) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_2_visual_grounding/CHOIR.md)
+- **[NeurIPS'26]StableHand** — *StableHand: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video*
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.18553-b31b1b.svg)](https://arxiv.org/abs/2605.18553) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://huajian-zeng.github.io/projects/stablehand/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/StableHand_NeurIPS2026.md)
 - **[arXiv'26.05]GeoHand** — *GeoHand: Unlocking Prior Geometry Knowledge for Monocular 3D Hand Reconstruction*
   [![arXiv](https://img.shields.io/badge/arXiv-2605.17354-b31b1b.svg)](http://arxiv.org/abs/2605.17354) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/GeoHand_arXiv2026.md)
 - **[arXiv'26.04]Grasp in Gaussians** — *Grasp in Gaussians: Fast Monocular Reconstruction of Dynamic Hand-Object Interactions*
@@ -344,8 +374,14 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 
 > Open-vocabulary detection, promptable segmentation, and region association models (Grounding DINO, SAM/SAM 2/SAM 3, LISA) convert semantic prompts into visual evidence (boxes, masks, region tracks) for HOI reconstruction.
 
-- **[arXiv'26.05]CHOIR** — *CHOIR: Contact-aware 4D Hand-Object Interaction Reconstruction*
-  [![arXiv](https://img.shields.io/badge/arXiv-2605.20992-b31b1b.svg)](http://arxiv.org/abs/2605.20992) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_2_visual_grounding/CHOIR.md)
+- **[ACM MM'26]CHORES** — *CHORES: Clutter-Robust Hand-Object Reconstruction with Geometry-Conditioned Target Disambiguation*
+  [![Paper](https://img.shields.io/badge/Paper-ACM-4B5D67.svg)](https://doi.org/10.1145/3767308.3835108) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/AiPhDres/CHORES) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/CHORES_ACMMM2026.md)
+- **[arXiv'26.11]EgoLabel** — *EgoLabel: Zero-Shot Egocentric Auto-Labeling with Cross-Modal Consistency*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.12149-b31b1b.svg)](https://arxiv.org/abs/2611.12149) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/EgoLabel_arXiv2026.md)
+- **[arXiv'26.10]4D-HOF** — *4D-HOF: Hand-Object Flow Matching for Feed-Forward 4D Interaction Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.08782-b31b1b.svg)](https://arxiv.org/abs/2610.08782) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://tamu-visual-ai.github.io/4D-HOF) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_2_shape_completion/4D_HOF_arXiv2026.md)
+- **[TOG'26]Open-CHOIR** — *Open-CHOIR: Open-World Contact-Aware 4D Hand-Object Interaction Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.20992-b31b1b.svg)](https://arxiv.org/abs/2605.20992) [![Paper](https://img.shields.io/badge/Paper-ACM-4B5D67.svg)](https://doi.org/10.1145/3842509) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://hxwork.github.io/collections/2026_CHOIR/index.html) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/hxwork/CHOIR) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_2_visual_grounding/CHOIR.md)
 - **[arXiv'26.02]AGILE** — *AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation*
   [![arXiv](https://img.shields.io/badge/arXiv-2602.04672-b31b1b.svg)](http://arxiv.org/abs/2602.04672) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_2_visual_grounding/AGILE.md)
 - **[arXiv'26.04]Grasp in Gaussians** — *Grasp in Gaussians: Fast Monocular Reconstruction of Dynamic Hand-Object Interactions*
@@ -382,6 +418,8 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 
 > LLMs/MLLMs/VLMs (GPT-4, LLaMA, Qwen) provide functional part identification, grasp/contact intent, task decomposition, and motion description knowledge. This knowledge is converted into interaction constraints for grasp and motion generation.
 
+- **[arXiv'26.11]CodeHOI** — *CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.31976-b31b1b.svg)](https://arxiv.org/abs/2611.31976) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://shpark97.github.io/CodeHOI/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_3_language_reasoning/CodeHOI_arXiv2026.md)
 - **[arXiv'26.03]AffordGrasp** — *AffordGrasp: Cross-Modal Diffusion for Affordance-Aware Grasp Synthesis*
   [![arXiv](https://img.shields.io/badge/arXiv-2603.08021-b31b1b.svg)](http://arxiv.org/abs/2603.08021) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter4_semantic_priors/4_3_language_reasoning/AffordGrasp.md)
 - **[arXiv'25.10]SynHLMA** — *SynHLMA:Synthesizing Hand Language Manipulation for Articulated Object with Discrete Human Object Interaction Representation*
@@ -440,6 +478,16 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 
 <!-- PAPER_LIST_VISUAL_REPRESENTATION_PRIORS -->
 
+- **[arXiv'26.11]HORCRUX** — *Generalizable Feed-Forward 3D Hand-Object Reconstruction with Coarse-to-Fine Contact Estimation*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.31812-b31b1b.svg)](https://arxiv.org/abs/2611.31812) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://shpark97.github.io/Horcrux) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/HORCRUX_arXiv2026.md)
+- **[arXiv'26.10]V-JEPA Hand** — *V-JEPA Hand: Simple, Accurate and Fast 3D Hand and Camera Trajectory Recovery from Egocentric Videos*
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.26780-b31b1b.svg)](https://arxiv.org/abs/2610.26780) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://qft-333.github.io/V-JEPA-Hand-Page/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/V-JEPA_Hand_arXiv2026.md)
+- **[arXiv'26.06]ViDiHand** — *The Surprising Effectiveness of Video Diffusion Models for Hand Motion Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2606.30308-b31b1b.svg)](https://arxiv.org/abs/2606.30308) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://vidihand.github.io) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/ViDiHand_arXiv2026.md)
+- **[ICLR'26]UniHand** — *UniHand: A Unified Model for Diverse Controlled 4D Hand Motion Modeling*
+  [![arXiv](https://img.shields.io/badge/arXiv-2602.21631-b31b1b.svg)](https://arxiv.org/abs/2602.21631) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/UniHand_ICLR2026.md)
+- **[CVPR'26]A2P** — *From 2D Alignment to 3D Plausibility: Unifying Heterogeneous 2D Priors and Penetration-Free Diffusion for Occlusion-Robust Two-Hand Reconstruction*
+  [![arXiv](https://img.shields.io/badge/arXiv-2503.17788-b31b1b.svg)](https://arxiv.org/abs/2503.17788) [![Paper](https://img.shields.io/badge/Paper-CVPR-4B5D67.svg)](https://cvpr.thecvf.com/virtual/2026/poster/37634) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://gaogehan.github.io/A2P/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/A2P_CVPR2026.md)
 - **[arXiv'26.02]HopFormer** — *HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control*
   [![arXiv](https://img.shields.io/badge/arXiv-2602.02268-b31b1b.svg)](https://arxiv.org/abs/2602.02268) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/HopFormer_arXiv2026.md)
 - **[ICCV'25]HORT** — *HORT: Monocular Hand-held Objects Reconstruction with Transformers*
@@ -496,6 +544,12 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 
 > Video diffusion models (DynamiCrafter, CogVideoX, Wan) provide temporal appearance and identity persistence priors for HOI video generation, inpainting, and reenactment, with FLUX.1 supplying image-prior appearance initialization and inpainting conditions within these video pipelines. Generative world-model methods further leverage video prediction and interaction dynamics to model future hand-object states.
 
+- **[CVPR'26]HandWorld** — *HandWorld: Hand-Centric Unified Video Action Generation*
+  [![Paper](https://img.shields.io/badge/Paper-CVPR-4B5D67.svg)](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_HandWorld_Hand-Centric_Unified_Video_Action_Generation_CVPR_2026_paper.html) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_3_video_generative/HandWorld_CVPR2026.md)
+- **[arXiv'26.05]DexSIM** — *DexSIM: Real-Time Dexterous Simulation with Unified Causal Video Diffusion*
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.24630-b31b1b.svg)](https://arxiv.org/abs/2605.24630) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_3_video_generative/DexSIM_arXiv2026.md)
+- **[arXiv'26.03]GenHOI** — *GenHOI: Towards Object-Consistent Hand-Object Interaction with Temporally Balanced and Spatially Selective Object Injection*
+  [![arXiv](https://img.shields.io/badge/arXiv-2603.06048-b31b1b.svg)](https://arxiv.org/abs/2603.06048) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://xuanhuang0.github.io/GenHOI/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_3_video_generative/GenHOI_arXiv2026.md)
 - **[arXiv'26.03]PAM** — *PAM: A Pose-Appearance-Motion Engine for Sim-to-Real HOI Video Generation*
   [![arXiv](https://img.shields.io/badge/arXiv-2603.22193-b31b1b.svg)](http://arxiv.org/abs/2603.22193) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/GasaiYU/PAM) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_3_video_generative/PAM.md)
 - **[arXiv'26.04]HVG-3D** — *HVG-3D: Bridging Real and Simulation Domains for 3D-Conditional Hand-Object Interaction Video Synthesis*
@@ -673,6 +727,10 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
   [![arXiv](https://img.shields.io/badge/arXiv-2606.17846-b31b1b.svg)](https://arxiv.org/abs/2606.17846) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter6_robot_learning/6_4_hoi_to_robot_data_engines/Qwen_RobotManip_arXiv2026.md)
 - **[arXiv'26.06]Do as I Do** — *Do as I Do: Dexterous Manipulation Data from Everyday Human Videos*
   [![arXiv](https://img.shields.io/badge/arXiv-2606.19333-b31b1b.svg)](https://arxiv.org/abs/2606.19333) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter6_robot_learning/6_4_hoi_to_robot_data_engines/Do_as_I_Do_arXiv2026.md)
+- **[arXiv'26.09]MEgoVista** — *MEgoVista: Multi-view Ego-aware Motion Estimation for Metric 4D Hands and Head in the Wild*
+  [![arXiv](https://img.shields.io/badge/arXiv-2609.16684-b31b1b.svg)](https://arxiv.org/abs/2609.16684) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/MEgoVista_arXiv2026.md)
+- **[arXiv'26.11]WinDEX** — *WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.21143-b31b1b.svg)](https://arxiv.org/abs/2611.21143) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://fruitrabbit.github.io/WinDEX/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter3_3d_geometry_priors/3_4_spatial_geometry/WinDEX_arXiv2026.md)
 
 ---
 
@@ -736,6 +794,10 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
   [![Paper](https://img.shields.io/badge/Paper-CVPR-4B5D67.svg)](https://ieeexplore.ieee.org/document/8578148/) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/FPHA_2018.md)
 - **[CVPR'25]GigaHands** — *GigaHands: A Massive Annotated Dataset of Bimanual Hand Activities*
   [![arXiv](https://img.shields.io/badge/arXiv-2412.04244-b31b1b.svg)](https://arxiv.org/abs/2412.04244) [![Paper](https://img.shields.io/badge/Paper-CVPR-4B5D67.svg)](https://ivl.cs.brown.edu/research/gigahands.html) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://ivl.cs.brown.edu/research/gigahands.html) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/GigaHands_CVPR2025.md)
+- **[arXiv'26.03]AnyHand** — *AnyHand: A Large-Scale Synthetic Dataset for RGB(-D) Hand Pose Estimation*
+  [![arXiv](https://img.shields.io/badge/arXiv-2603.25726-b31b1b.svg)](https://arxiv.org/abs/2603.25726) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://chen-si-cs.github.io/projects/AnyHand) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/AnyHand_arXiv2026.md)
+- **[ACM MM'26]DimHand** — *DimHand: A Large-Scale Benchmark for Hand Pose Estimation under Dynamic Low-Light Conditions*
+  [![Paper](https://img.shields.io/badge/Paper-ACM-4B5D67.svg)](https://doi.org/10.1145/3767308.3835262) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://hanlingzhan.github.io/DimHand) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/DimHand_ACMMM2026.md)
 
 <a id="62-generation-benchmarks"></a>
 ### 6.2 Generation Benchmarks
@@ -759,6 +821,8 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
   [![arXiv](https://img.shields.io/badge/arXiv-2603.28766-b31b1b.svg)](https://arxiv.org/abs/2603.28766) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://handx-project.github.io) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/HandX_arXiv2026.md)
 - **[arXiv'26.06]HUG-Bench** — *Human Universal Grasping*
   [![arXiv](https://img.shields.io/badge/arXiv-2606.17054-b31b1b.svg)](https://arxiv.org/abs/2606.17054) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://grasping.io) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/HUG_Bench_arXiv2026.md)
+- **[arXiv'26.11]HandiVid** — *HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation*
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.29693-b31b1b.svg)](https://arxiv.org/abs/2611.29693) [![Website](https://img.shields.io/badge/Website-page-0A66C2.svg)](https://huggingface.co/datasets/shaohao011/handivid) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/LynnReal-AI/LynnReal) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter7_datasets_metrics/datasets/HandiVid_arXiv2026.md)
 
 <a id="63-embodied-learning-data-sources"></a>
 ### 6.3 Embodied Learning Data Sources
