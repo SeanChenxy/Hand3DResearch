@@ -504,6 +504,8 @@ This repository accompanies our survey **Hand-Object Interaction in the Age of L
 **Prior Source Papers:**
 - **[arXiv'23.04]DINOv2** — *DINOv2: Learning Robust Visual Features without Supervision*
   [![arXiv](https://img.shields.io/badge/arXiv-2304.07193-b31b1b.svg)](https://arxiv.org/abs/2304.07193) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/DINOv2_arXiv2024.md)
+- **[arXiv'26.03]V-JEPA 2.1** — *V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning*
+  [![arXiv](https://img.shields.io/badge/arXiv-2603.14482-b31b1b.svg)](https://arxiv.org/abs/2603.14482) [![GitHub](https://img.shields.io/badge/GitHub-code-181717.svg?logo=github)](https://github.com/facebookresearch/vjepa2) [![Paper Summary](https://img.shields.io/badge/Paper_Summary-link-4B5D67.svg)](papers_summaries/chapter5_visual_motion_generative_priors/5_5_visual_representation_priors/V-JEPA_2.1_arXiv2026.md)
 
 <a id="42-image-generation-priors"></a>
 ### 4.2 Image Generation Priors
